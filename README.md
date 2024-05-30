@@ -4,5 +4,5 @@
   </a>
 </p>
 
-[![Alternative website](https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fuel-systems-website)](https://github.com/makesomelayouts/fuel-systems-website)<br>
+[![Alternative website](https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fuel-systems-website)](https://github.com/makesomelayouts/fuel-systems-website)
 [![WorldSKills](https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fiton)](https://github.com/makesomelayouts/fiton)
