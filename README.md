@@ -4,5 +4,30 @@
   </a>
 </p>
 
-[![Alternative website](https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fuel-systems-website)](https://github.com/makesomelayouts/fuel-systems-website)
-[![WorldSKills](https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fiton)](https://github.com/makesomelayouts/fiton)
+<a href="https://github.com/makesomelayouts/fuel-systems-website">
+  <picture>
+    <source
+      srcset="https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fuel-systems-website&theme=dark&hide_border=true"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fuel-systems-website"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fuel-systems-website" />
+  </picture>
+</a>
+
+<a href="https://github.com/makesomelayouts/fiton">
+  <picture>
+    <source
+      srcset="https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fiton&theme=dark&hide_border=true"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fiton"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=makesomelayouts&repo=fiton" />
+  </picture>
+</a>
