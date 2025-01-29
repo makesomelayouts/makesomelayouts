@@ -1,7 +1,7 @@
 [contact_tg]: https://t.me/makesomelayouts
 [contact_gmail]: mailto:makesomelayouts@gmail.com
 
-Hi there 👋<br>
+### Hi there 👋<br>
 🌱 I’m currently learning React<br>
 👯 I’m looking to collaborate with other content creators<br>
 🛠 I code with:&nbsp;
