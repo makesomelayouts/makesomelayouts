@@ -1,7 +1,9 @@
 [contact_tg]: https://t.me/makesomelayouts
 [contact_gmail]: mailto:makesomelayouts@gmail.com
 
-<img align='right' src='./assets/github_cat.gif' width='220'>
+<a href="https://github.com/makesomelayouts" target="_blank" rel="noopener noreferrer">
+  <img align="right" src="./assets/github_cat.gif" width="220" alt="GitHub Cat" title="My GitHub" />
+</a>
 
 ### Hi there 👋<br>
 
